@@ -124,3 +124,21 @@ footer p{margin:4px 0}
 @media (max-width:600px){.card{padding:20px 18px 22px}.book{grid-template-columns:minmax(0,1fr)}.book img{max-width:190px}.hero .wrap{padding-top:44px;padding-bottom:52px}
   dl.facts{grid-template-columns:minmax(0,1fr);gap:0}dl.facts dd{margin-bottom:9px}.card>h2 small{display:block;margin:6px 0 0;white-space:normal}.bar nav{margin-left:0}.mods li{grid-template-columns:36px minmax(0,1fr)}}
 @media print{.bar,.toc,.find,.jump{display:none}.cols{display:block}.card{box-shadow:none}}
+
+/* UCUG 1002 companion books */
+.c1002 .companions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:20px}
+.c1002 .companion{display:flex;flex-direction:column;scroll-margin-top:96px;min-width:0}
+.c1002 .cover-link{display:grid;place-items:center;padding:20px 12px;background:#edf5f4;border-radius:.6rem}
+.c1002 #mapping .cover-link{background:#f3f1eb}
+.c1002 .cover-link img{width:172px;box-shadow:0 6px 16px #152a322b,0 1px 3px #152a3220;border-radius:2px}
+.c1002 .companion h3{font:500 27px/1.15 var(--serif);margin:18px 0 3px}
+.c1002 .companion .zh-title{font-size:17px;margin:0;color:var(--accent)}
+.c1002 .companion .summary{margin:10px 0 16px}
+.c1002 .companion .book-info{font-size:14px;color:var(--mute);margin:auto 0 0}
+.c1002 .companion .btns{margin:9px 0 0;gap:8px}
+.c1002 .companion .btn{padding:8px 14px;font-size:15px;line-height:1.5}
+@media (max-width:680px){
+  .c1002 .companions{grid-template-columns:minmax(0,1fr);gap:26px}
+  .c1002 .cover-link img{width:155px}
+  .c1002 .companion{scroll-margin-top:16px}
+}
