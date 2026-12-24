@@ -136,7 +136,10 @@ footer p{margin:4px 0}
 .c1002 .companion h3{font:500 clamp(20px,2.1vw,24px)/1.2 var(--serif);margin:15px 0 3px}
 .c1002 .companion .zh-title{font-size:16px;margin:0;color:var(--accent)}
 .c1002 .companion .credit-line,.c1002 .companion .book-info{font-size:14px;text-align:center;color:var(--mute);margin:4px 0 0}
-.c1002 .companion .summary{font-size:15px;line-height:1.52;margin:12px 0 16px}
+.c1002 .companion .summary{font-size:15px;line-height:1.52;margin:12px 0 0}
+.c1002 .companion .summary[lang=zh]{line-height:1.65;margin:8px 0 16px}
+.c1002 .book-notes{display:none}
+.c1002 .lead-zh{display:block;margin-top:6px}
 .c1002 .companion .book-info{margin-top:auto}
 .c1002 .companion .btns{display:grid;grid-template-columns:2fr 3fr;gap:6px;margin:10px 0 0}
 .c1002 .companion .btn{font-size:14px;line-height:1.5;padding:8px 0;text-align:center;white-space:nowrap}
@@ -157,5 +160,10 @@ footer p{margin:4px 0}
   .c1002 .companion .summary,.c1002 .companion .credit-line,.c1002 .companion .book-info,.c1002 .companion .btn span{display:none}
   .c1002 .companion .btns{grid-template-columns:1fr;margin-top:auto;padding-top:12px}
   .c1002 .companion .btn{font-size:14px}
-  .c1002 .contents-jump{text-align:center;font-size:14px}
+  .c1002 .book-notes{display:block;margin-top:20px}
+  .c1002 .book-notes section{border-top:1px solid var(--line);padding:13px 0}
+  .c1002 .book-notes h3{font:700 16px/1.45 var(--sans);margin:0 0 5px}
+  .c1002 .book-notes h3 span{font-weight:400;color:var(--accent);margin-left:6px}
+  .c1002 .book-notes p{font-size:15px;line-height:1.6;margin:0 0 5px}
+  .c1002 .contents-jump{text-align:center;font-size:14px;margin-top:6px}
 }
