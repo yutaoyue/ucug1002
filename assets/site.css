@@ -24,6 +24,9 @@ img{max-width:100%;height:auto;display:block}
 .bar nav a{color:var(--mute);font-size:15px;padding:4px 0;border-bottom:2px solid transparent}
 .bar nav a:hover{color:var(--ink);text-decoration:none}
 .bar nav a[aria-current]{color:var(--accent);border-color:var(--accent);font-weight:700}
+.bar .star{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--accent);border-radius:99px;padding:4px 13px;color:var(--accent);font-size:14.5px;font-weight:700;line-height:1.35;white-space:nowrap}
+.bar .star:hover{background:var(--accent);color:#fff;text-decoration:none}
+@media (max-width:600px){.bar .star{order:1;margin-left:auto}.bar nav{order:2}}
 /* hero */
 .hero{position:relative;color:#fff;background:#0b0c10 center/cover no-repeat;isolation:isolate}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,7,10,.86) 0%,rgba(6,7,10,.62) 46%,rgba(6,7,10,.12) 100%)}
